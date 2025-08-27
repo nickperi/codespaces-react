@@ -7,6 +7,49 @@
   pointer-events: none;
 }
 
+div {
+  padding-bottom: 5vh;
+}
+
+td {
+  text-align: left;
+}
+
+th, td {
+  padding-right: 1rem;
+  border: 1px solid;
+}
+
+li {
+  text-align: justify;
+  list-style: none;
+  border-bottom: 1px solid;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: lightblue;
+}
+
+.added {
+  background-color: transparent;
+  color: lime;
+  border: none;
+  font-size: medium;
+}
+
+.removed {
+    background-color: transparent;
+    color:crimson;
+    border: none;
+    font-size: medium;
+}
+
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
